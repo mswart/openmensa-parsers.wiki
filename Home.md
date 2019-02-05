@@ -5,7 +5,7 @@
 | aachen                 | https://openmensa.org/parsers/18 <br /> https://openmensa.org/parsers/35 (Academica)
 | chemnitz_zwickau       | https://openmensa.org/parsers/44
 | darmstadt              | https://openmensa.org/parsers/12
-| dortmund               | -
+| dortmund               | TODO: [PR#88](https://github.com/mswart/openmensa-parsers/pull/88)
 | dresden                | https://openmensa.org/parsers/20
 | duesseldorf            | https://openmensa.org/parsers/46
 | erlangen_nuernberg     | https://openmensa.org/parsers/41
