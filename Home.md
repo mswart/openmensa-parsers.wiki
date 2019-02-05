@@ -2,7 +2,7 @@
 
 | Parser | openmensa.org |
 | --- | --- |
-| aachen                 | https://openmensa.org/parsers/18 <br /> https://openmensa.org/parsers/35
+| aachen                 | https://openmensa.org/parsers/18 <br /> https://openmensa.org/parsers/35 (Academica)
 | chemnitz_zwickau       | https://openmensa.org/parsers/44
 | darmstadt              | https://openmensa.org/parsers/12
 | dortmund               | -
