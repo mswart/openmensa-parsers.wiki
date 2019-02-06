@@ -22,5 +22,5 @@
 | rostock                | https://openmensa.org/parsers/47
 | saarland               | https://openmensa.org/parsers/60
 | siegen                 | https://openmensa.org/parsers/39
-| thueringen             | https://openmensa.org/parsers/3 (Jena) <br /> https://openmensa.org/parsers/7 (Erfurt) <br /> https://openmensa.org/parsers/13 (Weimar) <br /> https://openmensa.org/parsers/14 (Ilmenau)
+| thueringen             | https://openmensa.org/parsers/3
 | wuerzburg              | https://openmensa.org/parsers/24
